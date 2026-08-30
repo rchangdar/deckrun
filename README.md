@@ -1,5 +1,5 @@
 # deckrun
-
+check
 Write slides in Markdown or bring a self-contained HTML document, run a local server, and present either in the browser.
 
 - **Two formats** - Markdown decks with slide-by-slide presentation, or self-contained HTML documents with continuous scrolling
